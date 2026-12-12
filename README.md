@@ -6,8 +6,8 @@ comes from `lib.js`, the file the test suite runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Matrix-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Matrix-Calculator
+- Live page: https://amerkarim09.github.io/Amer-Karim-Matrix-Calculator/
+- Source: https://github.com/amerkarim09/Amer-Karim-Matrix-Calculator
 
 ## Worked examples the tests assert
 
